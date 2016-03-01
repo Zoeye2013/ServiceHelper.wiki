@@ -15,12 +15,12 @@ Figure 2, Figure 3, Figure 4 and Figure 5 describe the process of RTDA module an
 
 ![](https://cloud.githubusercontent.com/assets/3183689/13418156/7496330c-df7b-11e5-8fde-086671a55f6e.jpg)
 
-                  Figure 3. Detailed process of Process step 3 -- Manage found device
+         Figure 3. Detailed process of Process step 3 -- Manage found device
 
 ![](https://cloud.githubusercontent.com/assets/3183689/13418159/7791f73a-df7b-11e5-9921-d0c050993c87.jpg)
 
-                  Figure 4. Detailed process of Process step 4 -- Manage process records
+         Figure 4. Detailed process of Process step 4 -- Manage process records
 
 ![](https://cloud.githubusercontent.com/assets/3183689/13418160/7b09dd56-df7b-11e5-9e24-ccaeaa5aa0fa.jpg)
 
-                  Figure 6. Detailed process of Process step 3 -- Manage file output
+         Figure 6. Detailed process of Process step 3 -- Manage file output
